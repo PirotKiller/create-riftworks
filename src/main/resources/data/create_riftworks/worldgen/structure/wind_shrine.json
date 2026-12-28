@@ -1,0 +1,8 @@
+{
+  "type": "create_riftworks:rift_structure",
+  "kind": "wind_shrine",
+  "biomes": "#create_riftworks:has_structure/wind_shrine",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

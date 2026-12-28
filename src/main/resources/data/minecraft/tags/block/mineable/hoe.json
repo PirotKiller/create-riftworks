@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "create_riftworks:brasswood_leaves",
+    "create_riftworks:windwillow_leaves",
+    "create_riftworks:rustwood_leaves"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "SKS",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "create:brass_sheet"
+    },
+    "K": {
+      "item": "minecraft:oxidized_copper"
+    }
+  },
+  "result": {
+    "id": "create_riftworks:rust_cylinder",
+    "count": 1
+  }
+}

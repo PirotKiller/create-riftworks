@@ -1,0 +1,11 @@
+{
+  "values": [
+    "create_riftworks:clockwork_plate",
+    "create_riftworks:gearwork",
+    "create_riftworks:ashen_basalt",
+    "create_riftworks:aether_turf",
+    "create_riftworks:cloud_soil",
+    "create_riftworks:rust_sand",
+    "create_riftworks:rust_sandstone"
+  ]
+}

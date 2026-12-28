@@ -1,0 +1,17 @@
+{
+  "values": [
+    "create_riftworks:governor_sanctum",
+    "create_riftworks:automaton_workshop",
+    "create_riftworks:clock_tower",
+    "create_riftworks:broken_driveline",
+    "create_riftworks:boiler_hall",
+    "create_riftworks:pump_house",
+    "create_riftworks:geyser_terrace",
+    "create_riftworks:sky_dock",
+    "create_riftworks:windmill",
+    "create_riftworks:wind_shrine",
+    "create_riftworks:scrapyard_pit",
+    "create_riftworks:smokestacks",
+    "create_riftworks:crane_wreck"
+  ]
+}

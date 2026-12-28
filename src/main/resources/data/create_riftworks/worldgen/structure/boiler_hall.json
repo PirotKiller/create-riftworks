@@ -1,0 +1,8 @@
+{
+  "type": "create_riftworks:rift_structure",
+  "kind": "boiler_hall",
+  "biomes": "#create_riftworks:has_structure/boiler_hall",
+  "step": "underground_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

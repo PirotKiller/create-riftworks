@@ -1,0 +1,49 @@
+{
+  "values": {
+    "create_riftworks:brasswood_leaves": {
+      "chance": 0.3
+    },
+    "create_riftworks:windwillow_leaves": {
+      "chance": 0.3
+    },
+    "create_riftworks:rustwood_leaves": {
+      "chance": 0.3
+    },
+    "create_riftworks:brasswood_sapling": {
+      "chance": 0.3
+    },
+    "create_riftworks:windwillow_sapling": {
+      "chance": 0.3
+    },
+    "create_riftworks:rustwood_sapling": {
+      "chance": 0.3
+    },
+    "create_riftworks:spring_grass": {
+      "chance": 0.3
+    },
+    "create_riftworks:steam_reed": {
+      "chance": 0.3
+    },
+    "create_riftworks:aether_grass": {
+      "chance": 0.3
+    },
+    "create_riftworks:wire_bramble": {
+      "chance": 0.3
+    },
+    "create_riftworks:cogbloom": {
+      "chance": 0.65
+    },
+    "create_riftworks:cloudbell": {
+      "chance": 0.65
+    },
+    "create_riftworks:rust_thistle": {
+      "chance": 0.65
+    },
+    "create_riftworks:kettle_shroom": {
+      "chance": 0.65
+    },
+    "create_riftworks:steamcap": {
+      "chance": 0.85
+    }
+  }
+}

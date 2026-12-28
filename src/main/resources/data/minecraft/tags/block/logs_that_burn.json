@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "create_riftworks:brasswood_log",
+    "create_riftworks:windwillow_log",
+    "create_riftworks:rustwood_log"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "create_riftworks:skyworks",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "create_riftworks:cloud_isles"
+    },
+    "settings": "create_riftworks:skyworks"
+  }
+}

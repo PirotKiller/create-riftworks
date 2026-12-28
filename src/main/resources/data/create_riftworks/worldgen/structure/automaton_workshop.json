@@ -1,0 +1,8 @@
+{
+  "type": "create_riftworks:rift_structure",
+  "kind": "automaton_workshop",
+  "biomes": "#create_riftworks:has_structure/automaton_workshop",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

@@ -1,0 +1,8 @@
+{
+  "type": "create_riftworks:rift_structure",
+  "kind": "crane_wreck",
+  "biomes": "#create_riftworks:has_structure/crane_wreck",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

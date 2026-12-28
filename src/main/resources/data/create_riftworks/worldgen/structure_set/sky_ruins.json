@@ -1,0 +1,22 @@
+{
+  "structures": [
+    {
+      "structure": "create_riftworks:windmill",
+      "weight": 1
+    },
+    {
+      "structure": "create_riftworks:wind_shrine",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 14,
+    "separation": 7,
+    "salt": 48611209,
+    "exclusion_zone": {
+      "other_set": "create_riftworks:sky_dock",
+      "chunk_count": 7
+    }
+  }
+}

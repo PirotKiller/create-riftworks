@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "create_riftworks:brasswood_sapling",
+    "create_riftworks:windwillow_sapling",
+    "create_riftworks:rustwood_sapling"
+  ]
+}

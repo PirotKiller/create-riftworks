@@ -1,0 +1,8 @@
+{
+  "type": "create_riftworks:rift_structure",
+  "kind": "scrapyard_pit",
+  "biomes": "#create_riftworks:has_structure/scrapyard_pit",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

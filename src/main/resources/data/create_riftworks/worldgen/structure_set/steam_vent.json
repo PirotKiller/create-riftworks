@@ -1,0 +1,28 @@
+{
+  "structures": [
+    {
+      "structure": "create_riftworks:steam_vent",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "create_riftworks:spaced",
+    "spacing": 8,
+    "separation": 3,
+    "salt": 48611201,
+    "keep_clear_of": [
+      {
+        "other_set": "create_riftworks:governor_sanctum",
+        "chunk_count": 5
+      },
+      {
+        "other_set": "create_riftworks:clockwork_ruins",
+        "chunk_count": 4
+      },
+      {
+        "other_set": "create_riftworks:fallen_gear",
+        "chunk_count": 3
+      }
+    ]
+  }
+}

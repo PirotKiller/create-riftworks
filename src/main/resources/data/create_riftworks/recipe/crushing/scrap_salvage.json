@@ -1,0 +1,39 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "create_riftworks:scrap_salvage"
+    }
+  ],
+  "processing_time": 200,
+  "results": [
+    {
+      "id": "minecraft:iron_nugget",
+      "count": 6
+    },
+    {
+      "id": "minecraft:iron_nugget",
+      "count": 3,
+      "chance": 0.5
+    },
+    {
+      "id": "create:copper_nugget",
+      "count": 4,
+      "chance": 0.75
+    },
+    {
+      "id": "create:zinc_nugget",
+      "count": 3,
+      "chance": 0.5
+    },
+    {
+      "id": "create:brass_nugget",
+      "count": 2,
+      "chance": 0.25
+    },
+    {
+      "id": "create:experience_nugget",
+      "chance": 0.5
+    }
+  ]
+}

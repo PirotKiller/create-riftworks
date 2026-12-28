@@ -1,0 +1,71 @@
+{
+  "has_precipitation": false,
+  "temperature": 1.5,
+  "downfall": 0,
+  "effects": {
+    "sky_color": 9666936,
+    "fog_color": 11039829,
+    "water_color": 6660005,
+    "water_fog_color": 5399654,
+    "particle": {
+      "options": {
+        "type": "minecraft:cloud"
+      },
+      "probability": 0.009
+    }
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "create_riftworks:valve_imp",
+        "weight": 80,
+        "minCount": 1,
+        "maxCount": 3
+      },
+      {
+        "type": "create_riftworks:scald_eel",
+        "weight": 60,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "create_riftworks:boiler_golem",
+        "weight": 50,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "create_riftworks:stoker",
+        "weight": 50,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "create_riftworks:diver",
+        "weight": 40,
+        "minCount": 1,
+        "maxCount": 2
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "create_riftworks:ore_pressure_crystal_ore"
+    ],
+    [],
+    [],
+    [
+      "create_riftworks:steamcaps",
+      "create_riftworks:steamcaps_flat",
+      "create_riftworks:steam_plants"
+    ]
+  ]
+}

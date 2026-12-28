@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "create_riftworks:rift_frame",
+    "create_riftworks:rift_drive"
+  ]
+}

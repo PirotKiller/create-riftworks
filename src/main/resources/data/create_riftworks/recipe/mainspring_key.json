@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GBG",
+    "BMB",
+    "GBG"
+  ],
+  "key": {
+    "G": {
+      "item": "create_riftworks:precision_gear"
+    },
+    "B": {
+      "item": "create:brass_ingot"
+    },
+    "M": {
+      "item": "create:precision_mechanism"
+    }
+  },
+  "result": {
+    "id": "create_riftworks:mainspring_key",
+    "count": 1
+  }
+}

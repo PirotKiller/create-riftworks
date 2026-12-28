@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "create_riftworks:rift_frame",
+    "create_riftworks:rift_drive",
+    "create_riftworks:scrap_heap",
+    "create_riftworks:foundry_stone",
+    "create_riftworks:gearwork",
+    "create_riftworks:clockwork_plate",
+    "create_riftworks:brass_vein",
+    "create_riftworks:boiler_stone",
+    "create_riftworks:ashen_basalt",
+    "create_riftworks:steam_vent",
+    "create_riftworks:pressure_crystal_ore",
+    "create_riftworks:cloudstone",
+    "create_riftworks:rustrock",
+    "create_riftworks:rust_sandstone",
+    "create_riftworks:scrap_vein"
+  ]
+}

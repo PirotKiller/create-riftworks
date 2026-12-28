@@ -1,0 +1,145 @@
+plugins {
+    id 'java-library'
+    id 'idea'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+version = mod_version
+group = mod_group_id
+
+repositories {
+    mavenLocal()
+    maven {
+        // GeckoLib animates the creatures
+        name = 'GeckoLib'
+        url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/'
+        content {
+            includeGroupByRegex('software\\.bernie.*')
+            includeGroup('com.eliotlash.mclib')
+        }
+    }
+    maven {
+        // Create, Ponder and Flywheel
+        name = 'Create'
+        url = 'https://maven.createmod.net'
+    }
+    maven {
+        // Registrate (a dependency of Create)
+        name = 'Registrate'
+        url = 'https://mvn.devos.one/snapshots'
+    }
+}
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+// Generates and draws every structure without opening the game (gradlew runWorldTest). Not in the jar.
+sourceSets {
+    worldtest {
+        compileClasspath += main.output
+        runtimeClasspath += main.output
+    }
+}
+configurations {
+    worldtestCompileClasspath.extendsFrom compileClasspath
+    worldtestRuntimeClasspath.extendsFrom runtimeClasspath
+}
+
+neoForge {
+    version = project.neo_version
+    addModdingDependenciesTo sourceSets.worldtest
+
+    parchment {
+        mappingsVersion = project.parchment_mappings_version
+        minecraftVersion = project.parchment_minecraft_version
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+        riftworks_worldtest {
+            sourceSet(sourceSets.worldtest)
+        }
+    }
+
+    runs {
+        client {
+            client()
+            loadedMods = [mods."${mod_id}"]
+        }
+        server {
+            server()
+            loadedMods = [mods."${mod_id}"]
+            programArgument '--nogui'
+        }
+        worldTest {
+            type = 'gameTestServer'
+            sourceSet = sourceSets.worldtest
+            gameDirectory = layout.buildDirectory.dir('worldtest/run')
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'riftworks_worldtest,minecraft'
+            systemProperty 'riftworks.worldtest.out', layout.buildDirectory.dir('worldtest').get().asFile.path
+            loadedMods = [mods."${mod_id}", mods.riftworks_worldtest]
+            // e.g. gradlew runWorldTest -Psites=8 -Pseed=42
+            systemProperty 'riftworks.worldtest.sites', providers.gradleProperty('sites').getOrElse('3')
+            systemProperty 'riftworks.worldtest.seed', providers.gradleProperty('seed').getOrElse('20261221')
+        }
+        // Runs the mobs' behaviour tests
+        mobTest {
+            type = 'gameTestServer'
+            sourceSet = sourceSets.worldtest
+            gameDirectory = layout.buildDirectory.dir('mobtest/run')
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'riftworks_worldtest,minecraft'
+            systemProperty 'riftworks.mobtest', 'true'
+            loadedMods = [mods."${mod_id}", mods.riftworks_worldtest]
+        }
+        configureEach {
+            systemProperty 'forge.logging.markers', 'REGISTRIES'
+            logLevel = org.slf4j.event.Level.INFO
+        }
+    }
+
+}
+
+dependencies {
+    // Create, built the way its README recommends for add-ons
+    implementation("com.simibubi.create:create-${minecraft_version}:${create_version}:slim") { transitive = false }
+    implementation "net.createmod.ponder:ponder-neoforge:${ponder_version}+mc${minecraft_version}"
+    compileOnly "dev.engine-room.flywheel:flywheel-neoforge-api-${minecraft_version}:${flywheel_version}"
+    runtimeOnly "dev.engine-room.flywheel:flywheel-neoforge-${minecraft_version}:${flywheel_version}"
+    implementation "com.tterrag.registrate:Registrate:${registrate_version}"
+
+    // GeckoLib models and animates the creatures
+    implementation "software.bernie.geckolib:geckolib-neoforge-${minecraft_version}:${geckolib_version}"
+}
+
+var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
+    var replaceProperties = [minecraft_version      : minecraft_version,
+                             minecraft_version_range: minecraft_version_range,
+                             neo_version            : neo_version,
+                             neo_version_range      : neo_version_range,
+                             loader_version_range   : loader_version_range,
+                             mod_id                 : mod_id,
+                             mod_name               : mod_name,
+                             mod_license            : mod_license,
+                             mod_version            : mod_version,
+                             mod_authors            : mod_authors,
+                             mod_description        : mod_description,
+                             create_version_range   : create_version_range,
+                             geckolib_version       : geckolib_version]
+    inputs.properties replaceProperties
+    expand replaceProperties
+    from "src/main/templates"
+    into "build/generated/sources/modMetadata"
+}
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata
+
+idea {
+    module {
+        downloadSources = true
+    }
+}

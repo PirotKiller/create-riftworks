@@ -1,0 +1,40 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "equipment",
+  "key": {
+    "F": {
+      "item": "create_riftworks:governor_flywheel"
+    },
+    "O": {
+      "item": "create_riftworks:overpressure_core"
+    },
+    "W": {
+      "item": "create_riftworks:dreadnought_wheel"
+    },
+    "C": {
+      "item": "create_riftworks:colossus_core"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "B": {
+      "item": "create:brass_ingot"
+    }
+  },
+  "pattern": [
+    "  F  ",
+    " BPB ",
+    "OPNPW",
+    " BPB ",
+    "  C  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "create_riftworks:riftbreaker"
+  },
+  "show_notification": true
+}

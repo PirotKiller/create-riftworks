@@ -1,0 +1,26 @@
+{
+  "structures": [
+    {
+      "structure": "create_riftworks:automaton_workshop",
+      "weight": 1
+    },
+    {
+      "structure": "create_riftworks:clock_tower",
+      "weight": 1
+    },
+    {
+      "structure": "create_riftworks:broken_driveline",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 14,
+    "separation": 7,
+    "salt": 48611203,
+    "exclusion_zone": {
+      "other_set": "create_riftworks:governor_sanctum",
+      "chunk_count": 7
+    }
+  }
+}

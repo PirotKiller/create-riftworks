@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/nether_portal_ew",
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "portal": "create_riftworks:block/rift_portal_rust",
+    "particle": "create_riftworks:block/rift_portal_rust"
+  }
+}

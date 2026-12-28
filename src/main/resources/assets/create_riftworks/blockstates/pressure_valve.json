@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "vented=false": {
+      "model": "create_riftworks:block/pressure_valve"
+    },
+    "vented=true": {
+      "model": "create_riftworks:block/pressure_valve_vented"
+    }
+  }
+}

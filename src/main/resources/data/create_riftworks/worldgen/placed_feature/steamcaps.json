@@ -1,0 +1,32 @@
+{
+  "feature": "create_riftworks:steamcap",
+  "placement": [
+    {
+      "type": "minecraft:count_on_every_layer",
+      "count": 2
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_blocks",
+        "blocks": "minecraft:air"
+      }
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:would_survive",
+        "state": {
+          "Name": "create_riftworks:kettle_shroom"
+        }
+      }
+    },
+    {
+      "type": "create_riftworks:clear_of_structures",
+      "margin": 4
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

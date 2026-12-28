@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "create_riftworks:spring_grass",
+    "create_riftworks:steam_reed",
+    "create_riftworks:aether_grass",
+    "create_riftworks:wire_bramble",
+    "create_riftworks:cogbloom",
+    "create_riftworks:cloudbell",
+    "create_riftworks:rust_thistle",
+    "create_riftworks:kettle_shroom"
+  ]
+}

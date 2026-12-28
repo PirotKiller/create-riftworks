@@ -1,0 +1,22 @@
+{
+  "structures": [
+    {
+      "structure": "create_riftworks:pump_house",
+      "weight": 1
+    },
+    {
+      "structure": "create_riftworks:geyser_terrace",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 12,
+    "separation": 6,
+    "salt": 48611208,
+    "exclusion_zone": {
+      "other_set": "create_riftworks:boiler_hall",
+      "chunk_count": 7
+    }
+  }
+}

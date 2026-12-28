@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "SKS",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "create:brass_sheet"
+    },
+    "K": {
+      "item": "minecraft:phantom_membrane"
+    }
+  },
+  "result": {
+    "id": "create_riftworks:sky_cylinder",
+    "count": 1
+  }
+}

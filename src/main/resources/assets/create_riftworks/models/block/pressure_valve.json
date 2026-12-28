@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "create_riftworks:block/pressure_valve_top",
+    "side": "create_riftworks:block/pressure_valve_side"
+  }
+}

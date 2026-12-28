@@ -1,0 +1,24 @@
+{
+  "structures": [
+    {
+      "structure": "create_riftworks:fallen_gear",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "create_riftworks:spaced",
+    "spacing": 12,
+    "separation": 4,
+    "salt": 48611202,
+    "keep_clear_of": [
+      {
+        "other_set": "create_riftworks:governor_sanctum",
+        "chunk_count": 6
+      },
+      {
+        "other_set": "create_riftworks:clockwork_ruins",
+        "chunk_count": 5
+      }
+    ]
+  }
+}

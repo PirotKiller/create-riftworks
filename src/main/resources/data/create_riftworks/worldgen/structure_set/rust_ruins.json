@@ -1,0 +1,22 @@
+{
+  "structures": [
+    {
+      "structure": "create_riftworks:smokestacks",
+      "weight": 1
+    },
+    {
+      "structure": "create_riftworks:crane_wreck",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 14,
+    "separation": 7,
+    "salt": 48611210,
+    "exclusion_zone": {
+      "other_set": "create_riftworks:scrapyard_pit",
+      "chunk_count": 7
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "create_riftworks:block/pressure_crystal_ore"
+    }
+  }
+}

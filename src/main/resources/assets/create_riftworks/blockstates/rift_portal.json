@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "axis=x,realm=clockwork_realm": {
+      "model": "create_riftworks:block/rift_portal_clockwork_ns"
+    },
+    "axis=z,realm=clockwork_realm": {
+      "model": "create_riftworks:block/rift_portal_clockwork_ew"
+    },
+    "axis=x,realm=steam_depths": {
+      "model": "create_riftworks:block/rift_portal_steam_ns"
+    },
+    "axis=z,realm=steam_depths": {
+      "model": "create_riftworks:block/rift_portal_steam_ew"
+    },
+    "axis=x,realm=skyworks": {
+      "model": "create_riftworks:block/rift_portal_sky_ns"
+    },
+    "axis=z,realm=skyworks": {
+      "model": "create_riftworks:block/rift_portal_sky_ew"
+    },
+    "axis=x,realm=rust_wastes": {
+      "model": "create_riftworks:block/rift_portal_rust_ns"
+    },
+    "axis=z,realm=rust_wastes": {
+      "model": "create_riftworks:block/rift_portal_rust_ew"
+    }
+  }
+}

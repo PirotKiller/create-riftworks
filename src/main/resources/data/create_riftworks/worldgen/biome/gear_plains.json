@@ -1,0 +1,67 @@
+{
+  "has_precipitation": false,
+  "temperature": 1.5,
+  "downfall": 0,
+  "effects": {
+    "sky_color": 16760161,
+    "fog_color": 13992515,
+    "water_color": 3704251,
+    "water_fog_color": 1587289,
+    "particle": {
+      "options": {
+        "type": "minecraft:white_ash"
+      },
+      "probability": 0.022
+    }
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "create_riftworks:gear_spider",
+        "weight": 100,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "create_riftworks:rogue_automaton",
+        "weight": 60,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "create_riftworks:spring_hound",
+        "weight": 50,
+        "minCount": 2,
+        "maxCount": 3
+      }
+    ],
+    "creature": [
+      {
+        "type": "create_riftworks:tinker",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "create_riftworks:ore_brass_vein"
+    ],
+    [],
+    [],
+    [
+      "create_riftworks:trees_brasswood",
+      "create_riftworks:trees_brasswood_small",
+      "create_riftworks:clockwork_plants"
+    ]
+  ]
+}

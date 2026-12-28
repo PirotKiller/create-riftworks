@@ -1,0 +1,8 @@
+{
+  "type": "create_riftworks:pond",
+  "config": {
+    "state": {
+      "Name": "create_riftworks:cloud_soil"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "create_riftworks:clockwork_realm",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "create_riftworks:gear_plains"
+    },
+    "settings": "create_riftworks:clockwork_realm"
+  }
+}

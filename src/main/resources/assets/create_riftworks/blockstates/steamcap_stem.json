@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "create_riftworks:block/steamcap_stem_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "create_riftworks:block/steamcap_stem"
+    },
+    "axis=z": {
+      "model": "create_riftworks:block/steamcap_stem_horizontal",
+      "x": 90
+    }
+  }
+}

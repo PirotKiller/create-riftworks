@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "create_riftworks:block/windwillow_log",
+    "end": "create_riftworks:block/windwillow_log_top"
+  }
+}

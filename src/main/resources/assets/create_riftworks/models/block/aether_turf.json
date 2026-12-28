@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "create_riftworks:block/aether_turf_top",
+    "side": "create_riftworks:block/aether_turf_side",
+    "bottom": "create_riftworks:block/cloud_soil"
+  }
+}

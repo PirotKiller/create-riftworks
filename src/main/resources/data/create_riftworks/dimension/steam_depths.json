@@ -1,0 +1,11 @@
+{
+  "type": "create_riftworks:steam_depths",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "create_riftworks:boiling_caverns"
+    },
+    "settings": "create_riftworks:steam_depths"
+  }
+}

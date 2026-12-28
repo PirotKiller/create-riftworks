@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "create_riftworks:boiler_hall",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 52,
+    "separation": 34,
+    "salt": 48611205
+  }
+}

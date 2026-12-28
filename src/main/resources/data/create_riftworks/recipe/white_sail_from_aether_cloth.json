@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "C": {
+      "item": "create_riftworks:aether_cloth"
+    }
+  },
+  "result": {
+    "id": "create:white_sail",
+    "count": 8
+  }
+}

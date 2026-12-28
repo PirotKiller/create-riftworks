@@ -1,0 +1,63 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.6,
+  "downfall": 0,
+  "effects": {
+    "sky_color": 5618431,
+    "fog_color": 15989503,
+    "water_color": 3704251,
+    "water_fog_color": 1587289
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "create_riftworks:sky_salvager",
+        "weight": 70,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "create_riftworks:kite_ray",
+        "weight": 60,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "create_riftworks:propeller_drone",
+        "weight": 50,
+        "minCount": 3,
+        "maxCount": 5
+      }
+    ],
+    "creature": [
+      {
+        "type": "create_riftworks:sky_trader",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": [
+    [],
+    [
+      "create_riftworks:sky_pond"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "create_riftworks:sky_waterfall"
+    ],
+    [
+      "create_riftworks:trees_windwillow",
+      "create_riftworks:trees_windwillow_tall",
+      "create_riftworks:sky_plants"
+    ]
+  ]
+}

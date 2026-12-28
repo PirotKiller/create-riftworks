@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "create_riftworks:cogbloom",
+    "create_riftworks:cloudbell",
+    "create_riftworks:rust_thistle"
+  ]
+}

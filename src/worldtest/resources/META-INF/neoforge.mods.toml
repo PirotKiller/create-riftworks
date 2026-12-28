@@ -1,0 +1,15 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "riftworks_worldtest"
+version = "1"
+displayName = "Riftworks world test (development only)"
+
+[[dependencies.riftworks_worldtest]]
+modId = "create_riftworks"
+type = "required"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"

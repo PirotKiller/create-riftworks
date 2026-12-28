@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "create_riftworks:block/rift_drive",
+      "y": 90
+    },
+    "axis=z": {
+      "model": "create_riftworks:block/rift_drive"
+    }
+  }
+}

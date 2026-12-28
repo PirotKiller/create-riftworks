@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "create_riftworks:scrapyard_pit",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 56,
+    "separation": 36,
+    "salt": 48611207
+  }
+}
